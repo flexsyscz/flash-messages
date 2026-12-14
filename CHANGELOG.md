@@ -1,7 +1,7 @@
 Changelog
 =========
 
-2.1 (unreleased)
+2.1 (2026-12-14)
 ----------------
 
 This minor version contains several changes breaking backward compatibility, decided deliberately to fix a security issue
