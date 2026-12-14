@@ -39,10 +39,11 @@ Společná pravidla knihoven (PHP verze, DressCode, CI, konvence, vydávání) j
 
 ## Stav projektu
 
-- Vydaná verze je **v2.0.1** (tag na `main`). Větev `release/2.0` neexistuje. Stará řada 1.x je ve větvi `v1.0`, která se jmenuje stejně jako tag `v1.0` (nejednoznačné jméno, návrh: přejmenovat na `release/1.0`).
-- Rozpracovaná **2.1** ve větvi `fixes-v2.1` (převod na DressCode a CI, opravy z analýzy 2026-12-14). Do `main` půjde přes PR na GitHubu.
+- Aktuální verze je **v2.1** (tag na `main`, vydaná 2026-12-14 přes PR #1), větev `release/2.1`. `branch-alias` `dev-main: 2.1-dev`. `framework` je zvednutý na `^2.1`.
 - 2.1 obsahuje i změny rozbíjející zpětnou kompatibilitu, výslovně rozhodnuto uživatelem 2026-12-14: escapování zpráv (oprava XSS), nativní `created` bez Nextras, `name` → `caption`. Popsané v Upgrade notes v `CHANGELOG.md`.
-- Po vydání zvednout závislost v `framework` (a v `application`, `datagrids` podle potřeby) na `^2.1`.
+- Body z analýzy z 2026-12-14 jsou hotové. Zbývá jen úklid větví: větev `v1.0` se jmenuje stejně jako tag `v1.0` (návrh: přejmenovat na `release/1.0`), větev `release/2.0` neexistuje.
+- `application` a `datagrids` požadují `^2.0`, s 2.1 fungují; zvednout je, až budou potřebovat něco nového.
+- Změny se dělají ve vlastní větvi a do `main` jdou přes pull request na GitHubu.
 
 ## Plán pro 3.0
 
