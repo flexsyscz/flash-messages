@@ -5,6 +5,4 @@ parameters:
 	level: 9
 	paths:
 		- src
-	ignoreErrors:
-		-
-			identifier: trait.unused
+		- tests

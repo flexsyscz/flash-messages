@@ -1,10 +1,11 @@
-<?php
-
-declare(strict_types=1);
+<?php declare(strict_types=1);
 
 namespace Flexsyscz\FlashMessages;
 
 
+/**
+ * Values correspond to Bootstrap contextual classes.
+ */
 enum MessageType: string
 {
 	case Info = 'info';
